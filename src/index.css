@@ -1,0 +1,114 @@
+
+.container {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #090040;
+  min-height: 100vh;
+  color: #fff;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #000;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.button-group {
+  display: flex;
+  margin-left: 10px;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-left: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.action-btn span {
+  margin-left: 5px;
+  color: #333;
+  font-size: 16px;
+}
+
+.status-text {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.device-card {
+  background: #583493;
+  border-radius: 12px;
+  padding: 15px;
+  color: #fff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.device-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.device-row.clickable {
+  cursor: pointer;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px 30px;
+  background: #583493;
+  color: #fff;
+  font-size: 14px;
+}
+
+.webview-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.webview-header {
+  background: #fff;
+  padding: 10px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: purple;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.webview-frame {
+  flex: 1;
+  border: none;
+} 
